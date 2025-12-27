@@ -1,0 +1,259 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #ffffff;
+  color: #333;
+  line-height: 1.6;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.header {
+  background: #0b2c4d;
+  color: #fff;
+  padding: 40px 0;
+  text-align: center;
+}
+
+.header h1 {
+  font-size: 2rem;
+}
+
+.header p {
+  margin-top: 8px;
+}
+
+.cta {
+  margin-top: 15px;
+}
+
+.btn {
+  display: inline-block;
+  margin: 5px;
+  padding: 10px 18px;
+  background: #ffffff;
+  color: #0b2c4d;
+  text-decoration: none;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+.whatsapp {
+  background: #25D366;
+  color: #fff;
+}
+
+.trust {
+  background: #f4f4f4;
+  padding: 20px 0;
+}
+
+.trust-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  text-align: center;
+}
+
+.about, .products, .contact {
+  padding: 40px 0;
+}
+
+.products ul {
+  list-style: none;
+  margin-top: 15px;
+}
+
+.products li {
+  padding: 6px 0;
+}
+
+.note {
+  margin-top: 10px;
+  font-style: italic;
+}
+
+.footer {
+  background: #0b2c4d;
+  color: #fff;
+  text-align: center;
+  padding: 15px 0;
+  font-size: 0.9rem;
+}
+
+/* Desktop */
+@media (min-width: 768px) {
+  .trust-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+.services {
+  padding: 60px 0;
+  background: linear-gradient(180deg, #f9fbfd, #ffffff);
+}
+
+.services h2 {
+  text-align: center;
+  color: #0b2c4d;
+}
+
+.services-subtitle {
+  text-align: center;
+  color: #555;
+  margin: 10px 0 35px;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 25px;
+}
+
+.service-card {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 30px 20px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+}
+
+.service-card .icon {
+  font-size: 40px;
+  display: inline-block;
+  margin-bottom: 15px;
+}
+
+.service-card h3 {
+  color: #0b2c4d;
+  margin-bottom: 10px;
+  font-size: 1.1rem;
+}
+
+.service-card p {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+/* Desktop */
+@media (min-width: 768px) {
+  .services-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+/* PREMIUM SERVICES */
+.services-pro {
+  padding: 80px 0;
+  background: radial-gradient(circle at top, #0b2c4d 0%, #071a2f 100%);
+  color: #ffffff;
+}
+
+.services-head {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.services-head h2 {
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+}
+
+.services-head p {
+  color: #d1d9e6;
+  max-width: 700px;
+  margin: auto;
+  font-size: 1rem;
+}
+
+.services-grid-pro {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 30px;
+}
+
+.service-pro-card {
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(12px);
+  border-radius: 18px;
+  padding: 35px 25px;
+  text-align: left;
+  border: 1px solid rgba(255,255,255,0.15);
+  transition: all 0.4s ease;
+}
+
+.service-pro-card:hover {
+  transform: translateY(-12px);
+  background: rgba(255,255,255,0.18);
+}
+
+.service-pro-card .icon {
+  font-size: 42px;
+  margin-bottom: 15px;
+}
+
+.service-pro-card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.service-pro-card p {
+  font-size: 0.95rem;
+  color: #e2e8f0;
+}
+
+.service-pro-card.highlight {
+  background: linear-gradient(135deg, #1f6fe5, #4facfe);
+  color: #ffffff;
+}
+
+.service-pro-card.highlight p {
+  color: #f1f5f9;
+}
+
+/* CTA */
+.services-cta {
+  margin-top: 50px;
+  text-align: center;
+}
+
+.cta-btn {
+  display: inline-block;
+  margin: 8px;
+  padding: 14px 28px;
+  border-radius: 30px;
+  background: #ffffff;
+  color: #0b2c4d;
+  font-weight: bold;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.cta-btn:hover {
+  transform: scale(1.05);
+}
+
+.cta-btn.whatsapp {
+  background: #25D366;
+  color: #ffffff;
+}
+
+/* Desktop */
+@media (min-width: 768px) {
+  .services-grid-pro {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
